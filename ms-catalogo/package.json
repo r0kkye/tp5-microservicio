@@ -1,0 +1,14 @@
+{
+  "name": "ms-catalogo",
+  "version": "1.0.0",
+  "description": "Microservicio de catalogo de libros",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Milagros Duran",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
